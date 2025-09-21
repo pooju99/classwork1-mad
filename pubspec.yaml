@@ -1,0 +1,15 @@
+name: cw01_counter_image_toggle
+description: CW #01 – Counter, Image Toggle with Animation, Theme Toggle, and Graduate Reset
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/image_a.png
+    - assets/images/image_b.png
